@@ -2,7 +2,7 @@
 service: erica-pro
 
 # Name of the container image.
-image: miranda-cmyk/erica-pro
+image: erica-pro
 
 # Deploy to these servers.
 servers:
@@ -28,10 +28,7 @@ proxy:
 
 # Credentials for your image host.
 registry:
-  server: ghcr.io
-  username: rnasc
-  password:
-    - KAMAL_REGISTRY_PASSWORD
+  server: localhost:5555
 
 # Configure builder setup.
 builder:
@@ -45,15 +42,6 @@ env:
   clear:
     NODE_ENV: production
     PORT: 3000
-  secret:
-    - MANUS_PROJECT_ID
-    - MANUS_JWT_SECRET
-    - MANUS_OAUTH_API_URL
-    - MANUS_OAUTH_PORTAL_URL
-    - MANUS_API_URL
-    - MANUS_API_KEY
-    - MANUS_API_BROWSER_KEY
-    - OWNER_OPEN_ID
 
 # Aliases are triggered with "bin/kamal <alias>". You can overwrite arguments on invocation:
 # "bin/kamal app logs -r job" will tail logs from the first server in the job section.
