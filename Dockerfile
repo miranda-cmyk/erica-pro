@@ -6,6 +6,7 @@ COPY patches ./patches
 RUN CI=1 pnpm install --frozen-lockfile
 COPY . .
 RUN pnpm build
+RUN pnpm prune --prod
 ENV NODE_ENV=production
 ENV PORT=3000
 EXPOSE 3000
