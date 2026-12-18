@@ -2,7 +2,7 @@
 service: erica-pro
 
 # Name of the container image.
-image: rnasc/erica-pro
+image: miranda-cmyk/erica-pro
 
 # Deploy to these servers.
 servers:
@@ -46,7 +46,6 @@ env:
     NODE_ENV: production
     PORT: 3000
   secret:
-    - DATABASE_URL
     - MANUS_PROJECT_ID
     - MANUS_JWT_SECRET
     - MANUS_OAUTH_API_URL
